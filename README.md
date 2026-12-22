@@ -1,218 +1,335 @@
-# Nestro
+<div align="center">
 
-Nestro is a responsive full-stack shopping demo built with React, TypeScript, Express, and MongoDB. It presents a curated catalogue of 40 products across four main categories. Product names, descriptions, and photos are initially sourced from DummyJSON; selected records are saved in MongoDB so normal browsing uses the database. Prices and stock are illustrative demo values in INR.
+<h1>NESTRO<span style="color:#7d8e74;">.</span></h1>
 
-This project does not process real payments. Checkout creates a mock order after validating delivery details, checking database stock, and calculating the amount from MongoDB product prices.
+<p><strong>Discover better. Shop smarter. Experience Nestro.</strong></p>
 
-## Project overview
+<p>
+  A calm, editorial full-stack e-commerce web application built with React, TypeScript, Express, and MongoDB — designed for thoughtful browsing, reliable server-side order calculation, and a clean everyday shopping flow across four curated departments.
+</p>
 
-The React application provides the storefront and shopping flows. The Express API serves saved products and orders. Mongoose connects the API to the `nestro` database in MongoDB Atlas or another MongoDB deployment. Vite proxies local `/api` requests to Express during development.
+<p>
+  <a href="#tech-stack"><img src="https://img.shields.io/badge/React-18.3-232722?style=flat-square&logo=react&logoColor=61DAFB" alt="React 18" /></a>
+  <a href="#tech-stack"><img src="https://img.shields.io/badge/TypeScript-5.6-232722?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" /></a>
+  <a href="#tech-stack"><img src="https://img.shields.io/badge/Vite-6.0-232722?style=flat-square&logo=vite&logoColor=646CFF" alt="Vite" /></a>
+  <a href="#tech-stack"><img src="https://img.shields.io/badge/Node.js-20+-232722?style=flat-square&logo=node.js&logoColor=5FA04E" alt="Node.js" /></a>
+  <a href="#tech-stack"><img src="https://img.shields.io/badge/Express-4.21-232722?style=flat-square&logo=express&logoColor=ffffff" alt="Express" /></a>
+  <a href="#tech-stack"><img src="https://img.shields.io/badge/MongoDB-Mongoose_8.9-232722?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB" /></a>
+  <a href="#testing"><img src="https://img.shields.io/badge/Tests-Vitest_%26_Node_Runner-495d47?style=flat-square" alt="Tests" /></a>
+</p>
 
-### Categories
+<p>
+  <a href="#about-nestro">About</a> ·
+  <a href="#features">Features</a> ·
+  <a href="#architecture">Architecture</a> ·
+  <a href="#screenshots">Screenshots</a> ·
+  <a href="#getting-started-windows">Setup</a> ·
+  <a href="#api-overview">API</a>
+</p>
 
-- Electronics
-- Fashion
-- Beauty
-- Home & Living
+</div>
 
-The catalogue currently uses these four categories without subcategories.
+---
+
+## About Nestro
+
+Many sample shopping apps stop at static JSON grids or trust prices sent from the browser. **Nestro** takes a more grounded full-stack approach: it pairs a minimal, editorial storefront with an Express + Mongoose backend that validates queries, verifies live inventory, and calculates every order total strictly from database prices stored in MongoDB.
+
+Shoppers can explore products across **four core categories**:
+
+| Department | Focus | Example Subcategories |
+| :--- | :--- | :--- |
+| **Electronics** | Everyday devices & desk essentials | Smartphones, Laptops, Tablets, Mobile Accessories |
+| **Fashion** | Wardrobe staples & accessories | Shirts, Dresses, Footwear, Bags, Watches, Jewellery, Eyewear, Outerwear |
+| **Beauty** | Daily care & personal rituals | Makeup, Skincare, Fragrances, Hair Care, Body Care, Nails, Beauty Tools |
+| **Home & Living** | Objects for calmer spaces | Furniture, Home Decor, Kitchen & Dining, Lighting, Bedding & Bath |
+
+> **Storefront note:** Checkout in Nestro is a **local mock order flow** — it validates delivery details, checks real database stock, updates inventory, and saves confirmed orders to MongoDB without collecting payment credentials or charging a real card.
+
+---
 
 ## Features
 
-- Responsive home page, product catalogue, product details, wishlist, cart, checkout, and order confirmation pages
-- Search, category filtering, and price sorting
-- Product images from the selected DummyJSON records, with an in-app fallback when an image cannot load
-- Persistent cart and wishlist using browser `localStorage`
-- Stock-aware cart quantity controls
-- Delivery form validation for name, phone, email, address, city, state, and PIN code
-- Mock order creation, generated order IDs, saved order lookup, and stock updates
-- Server-side order totals calculated from product prices stored in MongoDB
+Everything listed below is implemented and verified in this repository:
 
-## Technology stack
+| Capability | What It Does |
+| :--- | :--- |
+| **Editorial Homepage** | Hero showcase, trust strip, four-category navigation grid, and balanced featured products across categories. |
+| **Product Catalogue** | Clean product cards with uncropped `object-fit: contain` framing, subcategory badges, INR formatting, and availability status. |
+| **Category & Subcategory Filtering** | Chip-based category switching paired with schema-aligned subcategory filters in human-readable labels. |
+| **Search** | Case-insensitive title search from both the sticky header bar and the catalogue filter panel (regex-escaped on the server). |
+| **Price Range & Sorting** | Inclusive minimum/maximum INR price filtering and server-side sorting (`Featured`, `Price: low to high`, `Price: high to low`). |
+| **Pagination** | Server-side pagination (`12`, `24`, or `48` per page) using `X-Total-Count`, `X-Page`, `X-Page-Size`, and `X-Total-Pages` headers. |
+| **Product Detail Pages** | Clickable breadcrumbs, framed product photo, description, live stock dot, Add to Bag, Wishlist toggle, and related items. |
+| **Persistent Shopping Cart** | Stored in browser `localStorage`, refreshed against live API stock on load, with stock-clamped quantity controls and item removal. |
+| **Wishlist** | One-click heart toggles on cards and detail pages with a dedicated saved-items page persisted in `localStorage`. |
+| **Checkout & Validation** | Client and server validation for name, phone, email, address, city, state, and 6-digit Indian PIN code. |
+| **Order Confirmation** | Server-side order totals computed strictly from MongoDB prices, atomic stock decrement with rollback on failure, generated `NES-UUID` order IDs, and lookup by order ID. |
+| **Responsive Design** | Custom neutral design system (`--paper`, `--cream`, muted sage, charcoal) tuned for desktop, tablet, and mobile viewports with sticky navigation and zero external UI frameworks. |
+| **Graceful Image Fallbacks** | In-app Nestro monogram placeholder rendered cleanly if a product image fails to load. |
 
-- **Frontend:** React 18, TypeScript, Vite, React Router, CSS
-- **Backend:** Node.js, Express, TypeScript, Mongoose
-- **Database:** MongoDB
-- **Catalogue source:** DummyJSON Products API, used by the explicit seed command
-- **Tests:** Vitest for client store calculations; Node.js test runner for server/API and catalogue tests
+---
 
-## System architecture
+## Tech Stack
 
-```text
-Browser (React + React Router)
-        │ /api requests
-        ▼
-Vite development proxy (localhost:5173 → localhost:4000)
-        │
-        ▼
-Express API ── Mongoose ── MongoDB database: nestro
-                               ├── Product records
-                               └── Mock order records
+<table>
+  <tr>
+    <th align="left">Layer</th>
+    <th align="left">Technologies</th>
+  </tr>
+  <tr>
+    <td><strong>Frontend</strong></td>
+    <td>React 18.3, TypeScript 5.6, Vite 6.0, React Router DOM 6.28, Lucide React 0.468, Custom CSS (<code>DM Sans</code>, <code>Manrope</code>, Georgia serif accents)</td>
+  </tr>
+  <tr>
+    <td><strong>Backend</strong></td>
+    <td>Node.js (20+), Express 4.21, TypeScript, Mongoose 8.9, <code>cors</code>, <code>dotenv</code></td>
+  </tr>
+  <tr>
+    <td><strong>Database</strong></td>
+    <td>MongoDB (local instance or compatible deployment), database name <code>nestro</code> (<code>products</code> and <code>orders</code> collections)</td>
+  </tr>
+  <tr>
+    <td><strong>Testing & Tooling</strong></td>
+    <td>Vitest 2.1 (client), Node.js built-in test runner (<code>node --test</code>, server), <code>tsx</code>, <code>concurrently</code>, npm Workspaces</td>
+  </tr>
+</table>
+
+---
+
+## Architecture
+
+Nestro runs as an npm workspaces monorepo with separate `client` and `server` packages. During local development, Vite serves the React storefront on port `5173` and proxies `/api` requests to Express on port `4000`, which reads and writes the `nestro` database through Mongoose.
+
+```mermaid
+flowchart LR
+    Browser["Browser<br/>React 18 + Router + localStorage"] -->|"HTTP /api/*"| Vite["Vite Dev Server<br/>localhost:5173"]
+    Vite -->|"/api proxy"| API["Express API<br/>localhost:4000"]
+    API --> Validation["Query & Order Validation<br/>Server-Side Pricing"]
+    Validation --> Mongoose["Mongoose 8.9"]
+    Mongoose --> DB[("MongoDB<br/>database: nestro")]
+    DB --> Products["products collection"]
+    DB --> Orders["orders collection"]
 ```
 
-The seed script fetches products from DummyJSON when run. It maps source categories into the four Nestro categories and writes the selected 40 records to MongoDB. The script assigns its own demo prices and stock; it does not use DummyJSON's sample price or stock values.
+**Why this separation matters:**
+- **Never trusts client totals:** Even if a request body supplies a tampered `unitPrice` or `total`, `POST /api/orders` ignores it and recomputes line totals and subtotals from MongoDB `Product` records.
+- **Stock-safe checkout:** Each item decrements stock using a conditional query (`stock: { $gte: quantity }`). If any item fails, previously decremented items in that request are rolled back and HTTP `409` is returned.
+- **Backward-compatible pagination:** `GET /api/products` keeps returning a JSON array; pagination metadata rides in exposed HTTP headers (`X-Total-Count`, `X-Page`, `X-Page-Size`, `X-Total-Pages`).
 
-## Project structure
+---
+
+## Project Structure
 
 ```text
-.
-├── client/
-│   ├── src/
-│   │   ├── App.tsx              # Pages, routes, and shared storefront UI
-│   │   ├── main.tsx             # React application entry point
-│   │   ├── store.tsx            # Cart, wishlist, and cart calculations
-│   │   ├── store.test.ts        # Cart calculation tests
-│   │   ├── styles.css           # Shared responsive styling
-│   │   └── types.ts             # API types and frontend requests
-│   ├── index.html
-│   ├── package.json
+Shopease/
+├── client/                          # React + TypeScript + Vite storefront
+│   ├── index.html                   # App shell and Google Fonts (DM Sans, Manrope)
+│   ├── package.json                 # Frontend scripts and dependencies
 │   ├── tsconfig.json
-│   └── vite.config.ts           # Vite config and /api proxy
-├── server/
+│   ├── vite.config.ts               # Vite dev server (:5173) and /api proxy → :4000
+│   └── src/
+│       ├── main.tsx                 # ReactDOM entry point & BrowserRouter setup
+│       ├── App.tsx                  # Routes, Header, Home, Catalogue, Detail, Cart, Wishlist, Checkout, OrderConfirmation
+│       ├── store.tsx                # Cart & wishlist React Context, localStorage sync, stock clamping
+│       ├── store.test.ts            # Vitest tests for cart subtotal & quantity bounds
+│       ├── types.ts                 # API types, SUBCATEGORIES, fetch helpers
+│       ├── types.test.ts            # Vitest tests for pagination headers & schema alignment
+│       └── styles.css               # Unified neutral design tokens, components & responsive rules
+├── server/                          # Express + TypeScript + Mongoose API
+│   ├── package.json                 # Backend scripts and dependencies
+│   ├── tsconfig.json
 │   ├── src/
-│   │   ├── index.ts             # Express API and MongoDB connection
-│   │   ├── catalogue.ts         # Source category mapping and selection
-│   │   ├── config.ts            # Loads the root .env file
-│   │   ├── seed.ts              # Imports or refreshes the 40 products
-│   │   └── models/              # Mongoose Product and Order models
-│   ├── test/
-│   │   ├── api-validation.test.js
-│   │   └── catalogue.test.js
-│   ├── package.json
-│   └── tsconfig.json
-├── .env.example
+│   │   ├── index.ts                 # Express server, routes, validation, MongoDB connection
+│   │   ├── config.ts                # Loads root .env consistently in dev and compiled modes
+│   │   ├── product-discovery.ts     # Strict query parsing, regex escaping, sorting & pagination
+│   │   ├── catalogue.ts             # DummyJSON category mapping & initial 40-product selection
+│   │   ├── seed.ts                  # Explicit seed script (40 products, 10 per category)
+│   │   ├── legacy-subcategory.ts    # Maps original DummyJSON source categories to subcategories
+│   │   └── models/
+│   │       ├── Product.ts           # Product schema, CATEGORIES, SUBCATEGORIES, source-ID index
+│   │       └── Order.ts             # Order schema with product ObjectId refs and line totals
+│   └── test/                        # Node.js test runner suites (mocked models, no live DB required)
+│       ├── api-validation.test.js
+│       ├── catalogue.test.js
+│       ├── catalogue-importer.test.js
+│       ├── catalogue-quality.test.js
+│       ├── product-discovery.test.js
+│       └── product-model.test.js
+├── .env.example                     # Safe environment variable template
 ├── .gitignore
-├── package.json                 # npm workspace scripts
+├── package.json                     # Workspace root scripts
 └── README.md
 ```
 
-Generated `dist`, dependency, coverage, and TypeScript build cache files are excluded from this outline and Git.
+---
 
-## Prerequisites
+## Screenshots
 
-- Node.js 20 or later and npm
-- A MongoDB database, such as a MongoDB Atlas cluster
-- Outbound internet access when running the seed command to fetch DummyJSON data
+No screenshot image files are committed to this repository yet. Replace the placeholders below with captures from your local running storefront once ready:
 
-## Installation and environment setup
+| Desktop — Homepage | Desktop — Product Catalogue |
+| :---: | :---: |
+| *Add screenshot: `docs/screenshots/home-desktop.png`* | *Add screenshot: `docs/screenshots/catalogue-desktop.png`* |
 
-1. Clone or download the repository and open a terminal in the project root.
+| Product Detail Page | Cart & Checkout |
+| :---: | :---: |
+| *Add screenshot: `docs/screenshots/product-detail.png`* | *Add screenshot: `docs/screenshots/checkout-flow.png`* |
 
-2. Install all workspace dependencies:
+| Mobile — Storefront & Filters | Order Confirmation |
+| :---: | :---: |
+| *Add screenshot: `docs/screenshots/mobile-view.png`* | *Add screenshot: `docs/screenshots/order-confirmation.png`* |
 
-   ```sh
-   npm install
-   ```
+---
 
-3. Create a root `.env` file from the example:
+## Getting Started (Windows)
 
-   ```sh
-   # macOS, Linux, or Git Bash
-   cp .env.example .env
+### Prerequisites
 
-   # Windows PowerShell
-   Copy-Item .env.example .env
-   ```
+- **Node.js 20+** and **npm**
+- **MongoDB** (local MongoDB Community Server running on `127.0.0.1:27017`, or your own MongoDB deployment)
+- Outbound internet access only when running `npm run seed` to fetch initial sample records
 
-4. Edit `.env` and replace the placeholders with your own MongoDB Atlas URI and settings:
+### 1. Clone the repository
 
-   ```env
-   MONGODB_URI=mongodb+srv://username:password@cluster-host/nestro?retryWrites=true&w=majority
-   PORT=4000
-   CLIENT_ORIGIN=http://localhost:5173
-   ```
+```powershell
+git clone https://github.com/Anusha190407/Shopease.git
+cd Shopease
+```
 
-   The API also selects the `nestro` database when it connects. URL-encode reserved characters in the database username or password before placing them in the URI.
+### 2. Install workspace dependencies
 
-5. In MongoDB Atlas, create a database user and add the development machine's public IP address under **Network Access**. Use a narrowly scoped IP entry; do not open access to all IP addresses for routine development.
+```powershell
+npm install
+```
 
-`.env` is ignored by Git. `.env.example` must contain placeholder values only. Never put credentials in source files, README text, screenshots, or commits.
+### 3. Configure environment variables
 
-## Seed the product catalogue
+Copy `.env.example` to `.env` in the project root:
 
-The seeder inserts or updates the selected records by their DummyJSON product ID. Run this after setting `MONGODB_URI` and before browsing if the database is empty:
+```powershell
+Copy-Item .env.example .env
+```
 
-```sh
+Open `.env` and fill in your values. The template uses these exact variables:
+
+```env
+MONGODB_URI=mongodb://127.0.0.1:27017/nestro
+PORT=4000
+CLIENT_ORIGIN=http://localhost:5173
+```
+
+> **Security note:** `.env` is ignored by Git. Never commit real connection strings, usernames, passwords, or API keys.
+
+### 4. Start MongoDB
+
+If using local MongoDB on Windows, ensure the `MongoDB` service is running:
+
+```powershell
+Get-Service MongoDB
+# If stopped:
+Start-Service MongoDB
+```
+
+### 5. Seed the catalogue *(optional — only if your database is empty)*
+
+```powershell
 npm run seed
 ```
 
-It fetches source product data from `https://dummyjson.com/products?limit=0`, selects 10 products per Nestro category, and stores product text and image URLs with locally generated demo prices and stock quantities. Re-running the command refreshes these records by source ID.
+This fetches sample records from DummyJSON and inserts/updates **40 products** (10 per Nestro category) in the `nestro` database with locally generated INR demo prices and stock counts.
 
-## Run the application
+### 6. Run frontend and backend together
 
-Start both the API and Vite development server from the project root:
-
-```sh
+```powershell
 npm run dev
 ```
 
-Open <http://localhost:5173>. Vite serves the frontend and proxies `/api` to Express on port 4000. The backend connects to MongoDB before it starts listening. Check <http://localhost:4000/api/health> for API and database status.
+Or run them in separate terminals:
 
-To run a server individually, use separate terminals from the project root:
-
-```sh
+```powershell
 npm run dev -w server
 npm run dev -w client
 ```
 
-The default API port is `4000`; set `PORT` in `.env` to change it. The Vite proxy target is configured in `client/vite.config.ts` and currently points to `http://localhost:4000`.
+### 7. Open Nestro
 
-## API endpoints
+- **Storefront:** <http://localhost:5173>
+- **API Health Check:** <http://localhost:4000/api/health>
 
-All API routes use the `/api` prefix and return JSON.
+---
+
+## Available Scripts
+
+| Command | Scope | Description |
+| :--- | :--- | :--- |
+| `npm run dev` | Root | Starts Express API (`:4000`) and Vite frontend (`:5173`) together via `concurrently`. |
+| `npm run build` | Client | Type-checks (`tsc -b`) and creates the Vite production bundle in `client/dist/`. |
+| `npm run build -w server` | Server | Compiles TypeScript server code to `server/dist/`. |
+| `npm run start -w server` | Server | Runs the compiled Express API (`node dist/index.js`). |
+| `npm test` | All | Runs client Vitest suite, builds the server, and runs Node.js server tests. |
+| `npm run seed` | Server | Seeds the initial 40-product catalogue from DummyJSON into MongoDB. |
+
+---
+
+## API Overview
+
+All endpoints live under `/api` and return JSON.
 
 | Method | Endpoint | Description |
-| --- | --- | --- |
-| `GET` | `/api/health` | Reports API status and whether Mongoose is connected to the database. |
-| `GET` | `/api/products` | Returns products in the four Nestro categories. Optional query parameters: `category`, `search`, and `sort=price-asc` or `sort=price-desc`. |
-| `GET` | `/api/products/:id` | Returns one product and up to four related products from its category. Accepts a MongoDB ID or DummyJSON source ID. |
-| `POST` | `/api/orders` | Validates customer information and product quantities, checks stock, calculates totals using saved product prices, decrements stock, and creates a mock order. |
-| `GET` | `/api/orders/:orderId` | Retrieves a saved order by its generated order ID. |
+| :--- | :--- | :--- |
+| `GET` | `/api/health` | Returns `{ status: "ok", database: boolean }` indicating API and Mongoose connection state. |
+| `GET` | `/api/products` | Lists products across the four Nestro categories. Supports combinable filters below. |
+| `GET` | `/api/products/:id` | Fetches a single product by MongoDB `_id` or numeric `dummyId`, plus up to 4 related products from the same category. |
+| `POST` | `/api/orders` | Validates delivery fields and items, checks & decrements stock, computes totals from DB prices, and creates a `NES-<UUID>` order. |
+| `GET` | `/api/orders/:orderId` | Retrieves a previously confirmed order by its generated `orderId`. |
 
-Order requests require customer name, phone, email, delivery address, city, state, PIN code, and an array of product IDs and positive integer quantities. The API returns `400` for invalid input and `409` when stock is insufficient. It does not accept a client-provided total as authoritative and does not integrate a payment provider.
+### `GET /api/products` Query Parameters
 
-## MongoDB Atlas configuration
+| Parameter | Example | Notes |
+| :--- | :--- | :--- |
+| `category` | `Electronics` | One of `Electronics`, `Fashion`, `Beauty`, `Home & Living`. |
+| `subcategory` | `laptops` | Must belong to the selected category when both are supplied; returns `400` otherwise. |
+| `search` | `blender` | Case-insensitive, regex-escaped match on product title (max 120 chars). |
+| `minPrice` / `maxPrice` | `1000` / `5000` | Inclusive INR selling-price bounds (`minPrice <= maxPrice`). |
+| `sort` | `price-asc` | Supports `price-asc` or `price-desc`. |
+| `page` / `limit` | `1` / `12` | Optional pagination (`limit` capped at `100`). Returns array body + pagination headers (`X-Total-Count`, `X-Page`, `X-Page-Size`, `X-Total-Pages`). |
 
-The backend reads `MONGODB_URI` from the root `.env` file. Mongoose connects to the database named `nestro`. On a successful connection, the API logs the database name and starts listening on the configured port. Connection failures are reported in the backend terminal; the API does not start listening until the initial connection succeeds.
+---
 
-Product records are stored in the `products` collection and mock orders in the `orders` collection (Mongoose collection names may be pluralized automatically). The seeder is the only part of normal setup that calls DummyJSON; storefront requests read from MongoDB.
+## Testing
 
-## Tests and build commands
-
-Run the tests that are present in the repository:
-
-```sh
+```powershell
 npm test
 ```
 
-- Client Vitest tests cover cart subtotal arithmetic and quantity clamping against stock.
-- Server Node tests cover health state, customer and item validation, order totals from database prices, stock updates and rejection, order lookup, catalogue selection, demo price/stock generation, and insufficient source data.
-- The server test script compiles the server before running its Node tests. These tests use mocked product/order model methods for order behavior; they do not require a live Atlas database.
+- **Frontend (`client/src/*.test.ts`):** Vitest tests covering cart subtotal calculation, stock-aware quantity clamping, pagination header parsing, and client/backend `SUBCATEGORIES` alignment.
+- **Backend (`server/test/*.test.js`):** Node.js built-in test runner covering health state, order input validation, server-side pricing against tampered request payloads, insufficient stock rejection, order lookup, product discovery query parsing/validation, schema constraints, and catalogue helpers. Server tests mock Mongoose model methods so they run cleanly without a live database.
 
-Build the frontend with:
+---
 
-```sh
-npm run build
-```
+## Future Enhancements *(Planned — Not Yet Implemented)*
 
-The server also has a TypeScript build script:
+- **User authentication & accounts** — Sign-up/login with server-side cart, wishlist, and order history persistence.
+- **Real payment gateway integration** — Secure checkout provider (e.g., Razorpay/Stripe) with webhook verification.
+- **Admin dashboard** — Product, inventory, category, and order management UI with role-based access.
+- **Order tracking & status updates** — Delivery timeline milestones beyond initial `Confirmed` status.
+- **Enhanced discovery** — Faceted filter counts, product condition metadata, and multi-image gallery views.
 
-```sh
-npm run build -w server
-```
+---
 
-## Security considerations
+## What This Project Demonstrates
 
-- Keep `.env` private and out of version control. Commit only `.env.example` with non-secret placeholders.
-- Use a dedicated MongoDB database user with only the access this project needs, and restrict Atlas Network Access to trusted IPs.
-- Do not put MongoDB credentials in client-side variables, because frontend environment values can be shipped to the browser.
-- Checkout is a mock flow and intentionally does not request or store card details.
-- Treat seeded prices and stock as college project demo data, not verified market information or real inventory.
+- Structuring a clean **React + TypeScript + Express + MongoDB** monorepo with npm workspaces.
+- Building **REST APIs with strict input validation**, regex escaping, explicit error statuses (`400`, `404`, `409`), and CORS header exposure for pagination.
+- Designing **trust-boundary-safe e-commerce checkout**: server-side price calculation, conditional stock updates, and compensating rollbacks.
+- Crafting a **responsive, cohesive CSS design system** using custom properties, sticky navigation, fluid grids, and accessible focus states without heavy UI libraries.
+- Maintaining confidence through **automated unit & API tests** across both frontend and backend.
 
-## Future enhancements
+---
 
-- Add pagination and richer filtering as the catalogue grows.
-- Add production deployment configuration and environment-specific CORS settings.
-- Add authentication and per-user cart/wishlist persistence if account features are needed.
-- Add integration tests against a disposable test database and automated CI checks.
-- Add product condition metadata for older or refurbished devices where relevant.
+## Author & Acknowledgements
+
+- **Author:** [Anusha190407](https://github.com/Anusha190407)
+- **Repository:** [github.com/Anusha190407/Shopease](https://github.com/Anusha190407/Shopease)
+- **Acknowledgements:** Sample catalogue metadata and product photography used during initial seeding are sourced from [DummyJSON](https://dummyjson.com). Icons provided by [Lucide](https://lucide.dev).

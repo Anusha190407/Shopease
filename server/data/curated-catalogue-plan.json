@@ -1,0 +1,1728 @@
+{
+  "schemaVersion": 1,
+  "note": "Approved Stage 2 plan: 160 curated replacements (40/category), selling price only, no discounts/promotions, rating null, local .jpg studio renders under client/public/images/.",
+  "selected": [
+    {
+      "sourceProductId": "electronics-smartphones-01",
+      "category": "Electronics",
+      "subcategory": "smartphones",
+      "title": "Android 5G Smartphone 128GB",
+      "description": "A balanced everyday handset with a large display and 128GB storage.",
+      "price": 18999,
+      "image": "/images/electronics/electronics-smartphones-01.jpg"
+    },
+    {
+      "sourceProductId": "electronics-smartphones-02",
+      "category": "Electronics",
+      "subcategory": "smartphones",
+      "title": "Compact 5G Smartphone 256GB",
+      "description": "A compact option for users who prefer a smaller phone with generous storage.",
+      "price": 24999,
+      "image": "/images/electronics/electronics-smartphones-02.jpg"
+    },
+    {
+      "sourceProductId": "electronics-smartphones-03",
+      "category": "Electronics",
+      "subcategory": "smartphones",
+      "title": "Entry-Level Android Smartphone",
+      "description": "A straightforward phone for calls, messaging, browsing and everyday apps.",
+      "price": 8999,
+      "image": "/images/electronics/electronics-smartphones-03.jpg"
+    },
+    {
+      "sourceProductId": "electronics-smartphones-04",
+      "category": "Electronics",
+      "subcategory": "smartphones",
+      "title": "Midrange Camera Smartphone",
+      "description": "A midrange handset designed around versatile everyday photography.",
+      "price": 17999,
+      "image": "/images/electronics/electronics-smartphones-04.jpg"
+    },
+    {
+      "sourceProductId": "electronics-smartphones-05",
+      "category": "Electronics",
+      "subcategory": "smartphones",
+      "title": "Long-Battery Android Smartphone",
+      "description": "A practical choice for users who prioritise battery life during busy days.",
+      "price": 14999,
+      "image": "/images/electronics/electronics-smartphones-05.jpg"
+    },
+    {
+      "sourceProductId": "electronics-smartphones-06",
+      "category": "Electronics",
+      "subcategory": "smartphones",
+      "title": "Large-Display 5G Smartphone",
+      "description": "A large-screen phone suited to video, reading and general multitasking.",
+      "price": 21999,
+      "image": "/images/electronics/electronics-smartphones-06.jpg"
+    },
+    {
+      "sourceProductId": "electronics-smartphones-08",
+      "category": "Electronics",
+      "subcategory": "smartphones",
+      "title": "Premium Android Smartphone 256GB",
+      "description": "A premium Android device with higher storage and performance positioning.",
+      "price": 54999,
+      "image": "/images/electronics/electronics-smartphones-08.jpg"
+    },
+    {
+      "sourceProductId": "electronics-smartphones-09",
+      "category": "Electronics",
+      "subcategory": "smartphones",
+      "title": "Rugged-Style Outdoor Smartphone",
+      "description": "A durable-style handset intended for travel and outdoor use.",
+      "price": 16999,
+      "image": "/images/electronics/electronics-smartphones-09.jpg"
+    },
+    {
+      "sourceProductId": "electronics-smartphones-12",
+      "category": "Electronics",
+      "subcategory": "smartphones",
+      "title": "Gaming-Oriented Android Smartphone",
+      "description": "A performance-focused phone for mobile games and demanding apps.",
+      "price": 27999,
+      "image": "/images/electronics/electronics-smartphones-12.jpg"
+    },
+    {
+      "sourceProductId": "electronics-smartphones-13",
+      "category": "Electronics",
+      "subcategory": "smartphones",
+      "title": "Foldable-Style Smartphone",
+      "description": "A premium concept-style demo listing; specifications must be confirmed before sale.",
+      "price": 64999,
+      "image": "/images/electronics/electronics-smartphones-13.jpg"
+    },
+    {
+      "sourceProductId": "electronics-laptops-01",
+      "category": "Electronics",
+      "subcategory": "laptops",
+      "title": "Everyday Student Laptop 14-inch",
+      "description": "A basic laptop concept for documents, online classes and web browsing.",
+      "price": 32999,
+      "image": "/images/electronics/electronics-laptops-01.jpg"
+    },
+    {
+      "sourceProductId": "electronics-laptops-02",
+      "category": "Electronics",
+      "subcategory": "laptops",
+      "title": "Business Laptop 15-inch",
+      "description": "A work-oriented laptop concept for office applications and multitasking.",
+      "price": 45999,
+      "image": "/images/electronics/electronics-laptops-02.jpg"
+    },
+    {
+      "sourceProductId": "electronics-laptops-03",
+      "category": "Electronics",
+      "subcategory": "laptops",
+      "title": "Slim Ultrabook 13-inch",
+      "description": "A lightweight laptop concept intended for travel and mobile work.",
+      "price": 58999,
+      "image": "/images/electronics/electronics-laptops-03.jpg"
+    },
+    {
+      "sourceProductId": "electronics-laptops-04",
+      "category": "Electronics",
+      "subcategory": "laptops",
+      "title": "Entry-Level Laptop 8GB RAM",
+      "description": "An entry-level configuration for everyday computing tasks.",
+      "price": 28999,
+      "image": "/images/electronics/electronics-laptops-04.jpg"
+    },
+    {
+      "sourceProductId": "electronics-laptops-05",
+      "category": "Electronics",
+      "subcategory": "laptops",
+      "title": "Creator Laptop 16-inch",
+      "description": "A higher-performance laptop concept for creative workflows; specifications need verification.",
+      "price": 74999,
+      "image": "/images/electronics/electronics-laptops-05.jpg"
+    },
+    {
+      "sourceProductId": "electronics-laptops-06",
+      "category": "Electronics",
+      "subcategory": "laptops",
+      "title": "Portable Laptop 14-inch 16GB",
+      "description": "A portable productivity laptop concept with 16GB memory.",
+      "price": 52999,
+      "image": "/images/electronics/electronics-laptops-06.jpg"
+    },
+    {
+      "sourceProductId": "electronics-laptops-07",
+      "category": "Electronics",
+      "subcategory": "laptops",
+      "title": "Gaming Laptop 15-inch",
+      "description": "A gaming-oriented laptop concept; graphics and performance specifications need verification.",
+      "price": 84999,
+      "image": "/images/electronics/electronics-laptops-07.jpg"
+    },
+    {
+      "sourceProductId": "electronics-tablets-01",
+      "category": "Electronics",
+      "subcategory": "tablets",
+      "title": "Compact Android Tablet 8-inch",
+      "description": "A compact tablet concept for reading, browsing and casual media.",
+      "price": 8999,
+      "image": "/images/electronics/electronics-tablets-01.jpg"
+    },
+    {
+      "sourceProductId": "electronics-tablets-02",
+      "category": "Electronics",
+      "subcategory": "tablets",
+      "title": "Everyday Android Tablet 10-inch",
+      "description": "A general-purpose tablet concept for study and entertainment.",
+      "price": 13999,
+      "image": "/images/electronics/electronics-tablets-02.jpg"
+    },
+    {
+      "sourceProductId": "electronics-tablets-03",
+      "category": "Electronics",
+      "subcategory": "tablets",
+      "title": "Large-Screen Android Tablet 11-inch",
+      "description": "A larger tablet concept for split-screen work and media.",
+      "price": 21999,
+      "image": "/images/electronics/electronics-tablets-03.jpg"
+    },
+    {
+      "sourceProductId": "electronics-tablets-04",
+      "category": "Electronics",
+      "subcategory": "tablets",
+      "title": "Student Tablet with Keyboard Case",
+      "description": "A study-oriented tablet bundle concept; included accessories require confirmation.",
+      "price": 18999,
+      "image": "/images/electronics/electronics-tablets-04.jpg"
+    },
+    {
+      "sourceProductId": "electronics-tablets-05",
+      "category": "Electronics",
+      "subcategory": "tablets",
+      "title": "Premium Productivity Tablet 12-inch",
+      "description": "A premium tablet concept for note-taking and productivity.",
+      "price": 34999,
+      "image": "/images/electronics/electronics-tablets-05.jpg"
+    },
+    {
+      "sourceProductId": "electronics-mobile-accessories-01",
+      "category": "Electronics",
+      "subcategory": "mobile-accessories",
+      "title": "USB-C Fast Charging Cable",
+      "description": "A replacement USB-C cable for compatible phones and accessories.",
+      "price": 299,
+      "image": "/images/electronics/electronics-mobile-accessories-01.jpg"
+    },
+    {
+      "sourceProductId": "electronics-mobile-accessories-02",
+      "category": "Electronics",
+      "subcategory": "mobile-accessories",
+      "title": "Braided USB-C Cable 2m",
+      "description": "A longer braided cable for desks and bedside charging.",
+      "price": 399,
+      "image": "/images/electronics/electronics-mobile-accessories-02.jpg"
+    },
+    {
+      "sourceProductId": "electronics-mobile-accessories-03",
+      "category": "Electronics",
+      "subcategory": "mobile-accessories",
+      "title": "20W USB-C Wall Charger",
+      "description": "A compact wall charger for compatible USB-C devices.",
+      "price": 699,
+      "image": "/images/electronics/electronics-mobile-accessories-03.jpg"
+    },
+    {
+      "sourceProductId": "electronics-mobile-accessories-04",
+      "category": "Electronics",
+      "subcategory": "mobile-accessories",
+      "title": "33W Fast Charger Adapter",
+      "description": "A higher-output charger concept; device compatibility should be checked.",
+      "price": 999,
+      "image": "/images/electronics/electronics-mobile-accessories-04.jpg"
+    },
+    {
+      "sourceProductId": "electronics-mobile-accessories-05",
+      "category": "Electronics",
+      "subcategory": "mobile-accessories",
+      "title": "Wireless Charging Pad",
+      "description": "A desk charging pad for compatible wireless-charging devices.",
+      "price": 1299,
+      "image": "/images/electronics/electronics-mobile-accessories-05.jpg"
+    },
+    {
+      "sourceProductId": "electronics-mobile-accessories-06",
+      "category": "Electronics",
+      "subcategory": "mobile-accessories",
+      "title": "Magnetic Phone Holder",
+      "description": "A phone holder for hands-free viewing on a desk.",
+      "price": 499,
+      "image": "/images/electronics/electronics-mobile-accessories-06.jpg"
+    },
+    {
+      "sourceProductId": "electronics-mobile-accessories-07",
+      "category": "Electronics",
+      "subcategory": "mobile-accessories",
+      "title": "Adjustable Mobile Stand",
+      "description": "A foldable stand for video calls and hands-free viewing.",
+      "price": 349,
+      "image": "/images/electronics/electronics-mobile-accessories-07.jpg"
+    },
+    {
+      "sourceProductId": "electronics-mobile-accessories-08",
+      "category": "Electronics",
+      "subcategory": "mobile-accessories",
+      "title": "Protective Phone Case",
+      "description": "A protective case concept; exact phone model compatibility must be selected.",
+      "price": 399,
+      "image": "/images/electronics/electronics-mobile-accessories-08.jpg"
+    },
+    {
+      "sourceProductId": "electronics-mobile-accessories-09",
+      "category": "Electronics",
+      "subcategory": "mobile-accessories",
+      "title": "Tempered Glass Screen Protector",
+      "description": "A screen protector listing requiring a matching phone model.",
+      "price": 199,
+      "image": "/images/electronics/electronics-mobile-accessories-09.jpg"
+    },
+    {
+      "sourceProductId": "electronics-mobile-accessories-10",
+      "category": "Electronics",
+      "subcategory": "mobile-accessories",
+      "title": "Camera Lens Protection Kit",
+      "description": "A camera protection accessory for compatible smartphone models.",
+      "price": 249,
+      "image": "/images/electronics/electronics-mobile-accessories-10.jpg"
+    },
+    {
+      "sourceProductId": "electronics-mobile-accessories-11",
+      "category": "Electronics",
+      "subcategory": "mobile-accessories",
+      "title": "Bluetooth Earbuds Case Cover",
+      "description": "A protective cover for a compatible earbuds charging case.",
+      "price": 299,
+      "image": "/images/electronics/electronics-mobile-accessories-11.jpg"
+    },
+    {
+      "sourceProductId": "electronics-mobile-accessories-12",
+      "category": "Electronics",
+      "subcategory": "mobile-accessories",
+      "title": "USB-C to 3.5mm Audio Adapter",
+      "description": "An audio adapter for compatible USB-C devices.",
+      "price": 449,
+      "image": "/images/electronics/electronics-mobile-accessories-12.jpg"
+    },
+    {
+      "sourceProductId": "electronics-mobile-accessories-13",
+      "category": "Electronics",
+      "subcategory": "mobile-accessories",
+      "title": "Portable Phone Tripod",
+      "description": "A compact tripod for mobile photography and video calls.",
+      "price": 799,
+      "image": "/images/electronics/electronics-mobile-accessories-13.jpg"
+    },
+    {
+      "sourceProductId": "electronics-mobile-accessories-14",
+      "category": "Electronics",
+      "subcategory": "mobile-accessories",
+      "title": "Selfie Stick with Remote",
+      "description": "A portable selfie stick concept with a remote shutter.",
+      "price": 899,
+      "image": "/images/electronics/electronics-mobile-accessories-14.jpg"
+    },
+    {
+      "sourceProductId": "electronics-mobile-accessories-15",
+      "category": "Electronics",
+      "subcategory": "mobile-accessories",
+      "title": "10000mAh Power Bank",
+      "description": "A portable battery pack concept; output and safety certifications require verification.",
+      "price": 1499,
+      "image": "/images/electronics/electronics-mobile-accessories-15.jpg"
+    },
+    {
+      "sourceProductId": "electronics-mobile-accessories-16",
+      "category": "Electronics",
+      "subcategory": "mobile-accessories",
+      "title": "20000mAh Power Bank",
+      "description": "A higher-capacity power bank concept for longer trips.",
+      "price": 2299,
+      "image": "/images/electronics/electronics-mobile-accessories-16.jpg"
+    },
+    {
+      "sourceProductId": "electronics-mobile-accessories-17",
+      "category": "Electronics",
+      "subcategory": "mobile-accessories",
+      "title": "Laptop Cooling Pad",
+      "description": "A ventilated laptop stand concept for desk use.",
+      "price": 1199,
+      "image": "/images/electronics/electronics-mobile-accessories-17.jpg"
+    },
+    {
+      "sourceProductId": "electronics-mobile-accessories-18",
+      "category": "Electronics",
+      "subcategory": "mobile-accessories",
+      "title": "Wireless Keyboard and Mouse Set",
+      "description": "A wireless input set for a home or office workstation.",
+      "price": 1499,
+      "image": "/images/electronics/electronics-mobile-accessories-18.jpg"
+    },
+    {
+      "sourceProductId": "fashion-shirts-01",
+      "category": "Fashion",
+      "subcategory": "shirts",
+      "title": "Classic Oxford Cotton Shirt",
+      "description": "A versatile button-down shirt concept for office and smart-casual outfits.",
+      "price": 1499,
+      "image": "/images/fashion/fashion-shirts-01.jpg"
+    },
+    {
+      "sourceProductId": "fashion-shirts-02",
+      "category": "Fashion",
+      "subcategory": "shirts",
+      "title": "Relaxed Fit Linen-Blend Shirt",
+      "description": "A relaxed shirt concept suited to warm-weather styling.",
+      "price": 1699,
+      "image": "/images/fashion/fashion-shirts-02.jpg"
+    },
+    {
+      "sourceProductId": "fashion-shirts-05",
+      "category": "Fashion",
+      "subcategory": "shirts",
+      "title": "Denim Casual Shirt",
+      "description": "A denim-look shirt concept for layered casual styling.",
+      "price": 1899,
+      "image": "/images/fashion/fashion-shirts-05.jpg"
+    },
+    {
+      "sourceProductId": "fashion-dresses-05",
+      "category": "Fashion",
+      "subcategory": "dresses",
+      "title": "Wrap-Style Midi Dress",
+      "description": "A wrap-style midi dress concept for occasion and everyday wear.",
+      "price": 2499,
+      "image": "/images/fashion/fashion-dresses-05.jpg"
+    },
+    {
+      "sourceProductId": "fashion-dresses-09",
+      "category": "Fashion",
+      "subcategory": "dresses",
+      "title": "Evening Occasion Dress",
+      "description": "An occasionwear dress concept; fabric and finish need specification.",
+      "price": 3499,
+      "image": "/images/fashion/fashion-dresses-09.jpg"
+    },
+    {
+      "sourceProductId": "fashion-footwear-01",
+      "category": "Fashion",
+      "subcategory": "footwear",
+      "title": "Everyday Running Shoes",
+      "description": "A general-purpose running shoe concept for light everyday activity.",
+      "price": 1999,
+      "image": "/images/fashion/fashion-footwear-01.jpg"
+    },
+    {
+      "sourceProductId": "fashion-footwear-02",
+      "category": "Fashion",
+      "subcategory": "footwear",
+      "title": "Canvas Low-Top Sneakers",
+      "description": "A casual canvas sneaker concept for daily wear.",
+      "price": 1299,
+      "image": "/images/fashion/fashion-footwear-02.jpg"
+    },
+    {
+      "sourceProductId": "fashion-footwear-03",
+      "category": "Fashion",
+      "subcategory": "footwear",
+      "title": "Classic White Casual Sneakers",
+      "description": "A minimal casual sneaker concept for versatile outfits.",
+      "price": 1799,
+      "image": "/images/fashion/fashion-footwear-03.jpg"
+    },
+    {
+      "sourceProductId": "fashion-footwear-04",
+      "category": "Fashion",
+      "subcategory": "footwear",
+      "title": "Cushioned Walking Shoes",
+      "description": "A walking shoe concept focused on everyday comfort.",
+      "price": 2199,
+      "image": "/images/fashion/fashion-footwear-04.jpg"
+    },
+    {
+      "sourceProductId": "fashion-footwear-05",
+      "category": "Fashion",
+      "subcategory": "footwear",
+      "title": "Leather-Look Formal Shoes",
+      "description": "A formal shoe concept for office and occasion wear.",
+      "price": 2499,
+      "image": "/images/fashion/fashion-footwear-05.jpg"
+    },
+    {
+      "sourceProductId": "fashion-footwear-06",
+      "category": "Fashion",
+      "subcategory": "footwear",
+      "title": "Slip-On Casual Loafers",
+      "description": "A slip-on loafer concept for smart-casual outfits.",
+      "price": 1599,
+      "image": "/images/fashion/fashion-footwear-06.jpg"
+    },
+    {
+      "sourceProductId": "fashion-footwear-07",
+      "category": "Fashion",
+      "subcategory": "footwear",
+      "title": "Outdoor Hiking Shoes",
+      "description": "An outdoor footwear concept; grip and water resistance need verification.",
+      "price": 3299,
+      "image": "/images/fashion/fashion-footwear-07.jpg"
+    },
+    {
+      "sourceProductId": "fashion-footwear-08",
+      "category": "Fashion",
+      "subcategory": "footwear",
+      "title": "Women's Everyday Flats",
+      "description": "A simple flat footwear concept for daily use.",
+      "price": 999,
+      "image": "/images/fashion/fashion-footwear-08.jpg"
+    },
+    {
+      "sourceProductId": "fashion-footwear-09",
+      "category": "Fashion",
+      "subcategory": "footwear",
+      "title": "Ankle-Length Casual Boots",
+      "description": "An ankle boot concept for cooler-weather outfits.",
+      "price": 2999,
+      "image": "/images/fashion/fashion-footwear-09.jpg"
+    },
+    {
+      "sourceProductId": "fashion-footwear-10",
+      "category": "Fashion",
+      "subcategory": "footwear",
+      "title": "Court-Style Sports Shoes",
+      "description": "A court-style shoe concept for casual sports and everyday wear.",
+      "price": 1899,
+      "image": "/images/fashion/fashion-footwear-10.jpg"
+    },
+    {
+      "sourceProductId": "fashion-bags-01",
+      "category": "Fashion",
+      "subcategory": "bags",
+      "title": "Structured Everyday Tote",
+      "description": "A structured tote concept for carrying daily essentials.",
+      "price": 1499,
+      "image": "/images/fashion/fashion-bags-01.jpg"
+    },
+    {
+      "sourceProductId": "fashion-bags-02",
+      "category": "Fashion",
+      "subcategory": "bags",
+      "title": "Compact Crossbody Bag",
+      "description": "A compact crossbody bag concept for hands-free outings.",
+      "price": 1299,
+      "image": "/images/fashion/fashion-bags-02.jpg"
+    },
+    {
+      "sourceProductId": "fashion-bags-03",
+      "category": "Fashion",
+      "subcategory": "bags",
+      "title": "Canvas Weekend Duffel",
+      "description": "A canvas duffel concept for short trips and gym use.",
+      "price": 1999,
+      "image": "/images/fashion/fashion-bags-03.jpg"
+    },
+    {
+      "sourceProductId": "fashion-bags-04",
+      "category": "Fashion",
+      "subcategory": "bags",
+      "title": "Minimal Laptop Backpack",
+      "description": "A laptop backpack concept with a dedicated device compartment.",
+      "price": 2299,
+      "image": "/images/fashion/fashion-bags-04.jpg"
+    },
+    {
+      "sourceProductId": "fashion-bags-05",
+      "category": "Fashion",
+      "subcategory": "bags",
+      "title": "Small Zip Wallet",
+      "description": "A compact wallet concept for cards and everyday essentials.",
+      "price": 699,
+      "image": "/images/fashion/fashion-bags-05.jpg"
+    },
+    {
+      "sourceProductId": "fashion-watches-01",
+      "category": "Fashion",
+      "subcategory": "watches",
+      "title": "Minimal Analog Wristwatch",
+      "description": "A minimal analog watch concept with a clean dial.",
+      "price": 1799,
+      "image": "/images/fashion/fashion-watches-01.jpg"
+    },
+    {
+      "sourceProductId": "fashion-watches-02",
+      "category": "Fashion",
+      "subcategory": "watches",
+      "title": "Classic Leather-Strap Watch",
+      "description": "A classic watch concept paired with a leather-look strap.",
+      "price": 2299,
+      "image": "/images/fashion/fashion-watches-02.jpg"
+    },
+    {
+      "sourceProductId": "fashion-watches-03",
+      "category": "Fashion",
+      "subcategory": "watches",
+      "title": "Stainless Steel Bracelet Watch",
+      "description": "A metal-bracelet watch concept for smart-casual styling.",
+      "price": 2999,
+      "image": "/images/fashion/fashion-watches-03.jpg"
+    },
+    {
+      "sourceProductId": "fashion-watches-04",
+      "category": "Fashion",
+      "subcategory": "watches",
+      "title": "Digital Sports Watch",
+      "description": "A digital sports watch concept for everyday timing.",
+      "price": 1499,
+      "image": "/images/fashion/fashion-watches-04.jpg"
+    },
+    {
+      "sourceProductId": "fashion-watches-05",
+      "category": "Fashion",
+      "subcategory": "watches",
+      "title": "Slim Dress Watch",
+      "description": "A slim dress-watch concept for formal outfits.",
+      "price": 2499,
+      "image": "/images/fashion/fashion-watches-05.jpg"
+    },
+    {
+      "sourceProductId": "fashion-watches-06",
+      "category": "Fashion",
+      "subcategory": "watches",
+      "title": "Everyday Silicone-Strap Watch",
+      "description": "A lightweight watch concept with a silicone-style strap.",
+      "price": 1199,
+      "image": "/images/fashion/fashion-watches-06.jpg"
+    },
+    {
+      "sourceProductId": "fashion-watches-07",
+      "category": "Fashion",
+      "subcategory": "watches",
+      "title": "Chronograph-Style Watch",
+      "description": "A chronograph-style design concept; functional features require verification.",
+      "price": 3499,
+      "image": "/images/fashion/fashion-watches-07.jpg"
+    },
+    {
+      "sourceProductId": "fashion-watches-08",
+      "category": "Fashion",
+      "subcategory": "watches",
+      "title": "Minimal Square-Dial Watch",
+      "description": "A square-dial watch concept with understated styling.",
+      "price": 1999,
+      "image": "/images/fashion/fashion-watches-08.jpg"
+    },
+    {
+      "sourceProductId": "fashion-watches-09",
+      "category": "Fashion",
+      "subcategory": "watches",
+      "title": "Outdoor-Style Digital Watch",
+      "description": "An outdoor-style digital watch concept; water resistance is not claimed.",
+      "price": 2199,
+      "image": "/images/fashion/fashion-watches-09.jpg"
+    },
+    {
+      "sourceProductId": "fashion-watches-10",
+      "category": "Fashion",
+      "subcategory": "watches",
+      "title": "Mesh-Strap Analog Watch",
+      "description": "An analog watch concept with a mesh-style metal strap.",
+      "price": 2799,
+      "image": "/images/fashion/fashion-watches-10.jpg"
+    },
+    {
+      "sourceProductId": "fashion-jewellery-01",
+      "category": "Fashion",
+      "subcategory": "jewellery",
+      "title": "Sterling-Silver Style Pendant",
+      "description": "A pendant necklace concept; metal purity must be verified before any material claim.",
+      "price": 999,
+      "image": "/images/fashion/fashion-jewellery-01.jpg"
+    },
+    {
+      "sourceProductId": "fashion-jewellery-02",
+      "category": "Fashion",
+      "subcategory": "jewellery",
+      "title": "Minimal Hoop Earrings",
+      "description": "A simple hoop earring concept for everyday styling.",
+      "price": 599,
+      "image": "/images/fashion/fashion-jewellery-02.jpg"
+    },
+    {
+      "sourceProductId": "fashion-jewellery-03",
+      "category": "Fashion",
+      "subcategory": "jewellery",
+      "title": "Layered Chain Necklace Set",
+      "description": "A layered necklace concept; material composition should be confirmed.",
+      "price": 899,
+      "image": "/images/fashion/fashion-jewellery-03.jpg"
+    },
+    {
+      "sourceProductId": "fashion-eyewear-01",
+      "category": "Fashion",
+      "subcategory": "eyewear",
+      "title": "Classic Round Sunglasses",
+      "description": "A round-frame sunglasses concept; UV protection requires certification.",
+      "price": 999,
+      "image": "/images/fashion/fashion-eyewear-01.jpg"
+    },
+    {
+      "sourceProductId": "fashion-eyewear-02",
+      "category": "Fashion",
+      "subcategory": "eyewear",
+      "title": "Rectangular Everyday Sunglasses",
+      "description": "A rectangular-frame sunglasses concept for casual styling.",
+      "price": 1199,
+      "image": "/images/fashion/fashion-eyewear-02.jpg"
+    },
+    {
+      "sourceProductId": "fashion-eyewear-03",
+      "category": "Fashion",
+      "subcategory": "eyewear",
+      "title": "Lightweight Reading Glasses Frame",
+      "description": "A reading-glasses frame concept; lens power must be selected separately.",
+      "price": 799,
+      "image": "/images/fashion/fashion-eyewear-03.jpg"
+    },
+    {
+      "sourceProductId": "fashion-eyewear-04",
+      "category": "Fashion",
+      "subcategory": "eyewear",
+      "title": "Oversized Fashion Sunglasses",
+      "description": "An oversized sunglasses concept; UV protection is not claimed.",
+      "price": 1399,
+      "image": "/images/fashion/fashion-eyewear-04.jpg"
+    },
+    {
+      "sourceProductId": "fashion-eyewear-05",
+      "category": "Fashion",
+      "subcategory": "eyewear",
+      "title": "Sport-Style Sunglasses",
+      "description": "A sport-style eyewear concept; lens performance requires verification.",
+      "price": 1499,
+      "image": "/images/fashion/fashion-eyewear-05.jpg"
+    },
+    {
+      "sourceProductId": "fashion-outerwear-01",
+      "category": "Fashion",
+      "subcategory": "outerwear",
+      "title": "Lightweight Zip Hoodie",
+      "description": "A lightweight hoodie concept for layering.",
+      "price": 1999,
+      "image": "/images/fashion/fashion-outerwear-01.jpg"
+    },
+    {
+      "sourceProductId": "fashion-outerwear-02",
+      "category": "Fashion",
+      "subcategory": "outerwear",
+      "title": "Casual Denim Jacket",
+      "description": "A denim jacket concept for casual layered outfits.",
+      "price": 2999,
+      "image": "/images/fashion/fashion-outerwear-02.jpg"
+    },
+    {
+      "sourceProductId": "beauty-makeup-02",
+      "category": "Beauty",
+      "subcategory": "makeup",
+      "title": "Hydrating Lip Balm Tint",
+      "description": "A tinted lip balm concept combining subtle colour with lip care.",
+      "price": 299,
+      "image": "/images/beauty/beauty-makeup-02.jpg"
+    },
+    {
+      "sourceProductId": "beauty-makeup-03",
+      "category": "Beauty",
+      "subcategory": "makeup",
+      "title": "Lightweight Liquid Foundation",
+      "description": "A liquid foundation concept; shade selection is required.",
+      "price": 799,
+      "image": "/images/beauty/beauty-makeup-03.jpg"
+    },
+    {
+      "sourceProductId": "beauty-makeup-07",
+      "category": "Beauty",
+      "subcategory": "makeup",
+      "title": "Soft Matte Liquid Lip Colour",
+      "description": "A liquid lip-colour concept with a soft matte finish.",
+      "price": 599,
+      "image": "/images/beauty/beauty-makeup-07.jpg"
+    },
+    {
+      "sourceProductId": "beauty-makeup-08",
+      "category": "Beauty",
+      "subcategory": "makeup",
+      "title": "Cream Blush Compact",
+      "description": "A cream blush concept for a natural-looking finish.",
+      "price": 499,
+      "image": "/images/beauty/beauty-makeup-08.jpg"
+    },
+    {
+      "sourceProductId": "beauty-makeup-09",
+      "category": "Beauty",
+      "subcategory": "makeup",
+      "title": "Precision Eyeliner Pen",
+      "description": "A felt-tip eyeliner concept for controlled application.",
+      "price": 349,
+      "image": "/images/beauty/beauty-makeup-09.jpg"
+    },
+    {
+      "sourceProductId": "beauty-makeup-10",
+      "category": "Beauty",
+      "subcategory": "makeup",
+      "title": "Concealer Stick",
+      "description": "A concealer stick concept for targeted coverage.",
+      "price": 399,
+      "image": "/images/beauty/beauty-makeup-10.jpg"
+    },
+    {
+      "sourceProductId": "beauty-makeup-11",
+      "category": "Beauty",
+      "subcategory": "makeup",
+      "title": "Makeup Setting Spray",
+      "description": "A setting-spray concept; performance claims require product testing.",
+      "price": 649,
+      "image": "/images/beauty/beauty-makeup-11.jpg"
+    },
+    {
+      "sourceProductId": "beauty-makeup-12",
+      "category": "Beauty",
+      "subcategory": "makeup",
+      "title": "Makeup Brush Starter Set",
+      "description": "A starter brush-set concept for basic makeup application.",
+      "price": 999,
+      "image": "/images/beauty/beauty-makeup-12.jpg"
+    },
+    {
+      "sourceProductId": "beauty-skincare-01",
+      "category": "Beauty",
+      "subcategory": "skincare",
+      "title": "Gentle Daily Face Cleanser",
+      "description": "A gentle cleanser concept for a simple daily skincare routine.",
+      "price": 399,
+      "image": "/images/beauty/beauty-skincare-01.jpg"
+    },
+    {
+      "sourceProductId": "beauty-skincare-02",
+      "category": "Beauty",
+      "subcategory": "skincare",
+      "title": "Hydrating Face Moisturizer",
+      "description": "A daily moisturizer concept for basic hydration.",
+      "price": 549,
+      "image": "/images/beauty/beauty-skincare-02.jpg"
+    },
+    {
+      "sourceProductId": "beauty-skincare-03",
+      "category": "Beauty",
+      "subcategory": "skincare",
+      "title": "Vitamin C Serum",
+      "description": "A vitamin-C serum concept; concentration and ingredient list require confirmation.",
+      "price": 699,
+      "image": "/images/beauty/beauty-skincare-03.jpg"
+    },
+    {
+      "sourceProductId": "beauty-skincare-04",
+      "category": "Beauty",
+      "subcategory": "skincare",
+      "title": "Hyaluronic Acid Serum",
+      "description": "A hydration-focused serum concept; formulation details require confirmation.",
+      "price": 649,
+      "image": "/images/beauty/beauty-skincare-04.jpg"
+    },
+    {
+      "sourceProductId": "beauty-skincare-05",
+      "category": "Beauty",
+      "subcategory": "skincare",
+      "title": "Daily Sunscreen SPF",
+      "description": "A sunscreen concept; SPF and broad-spectrum claims require verified testing.",
+      "price": 599,
+      "image": "/images/beauty/beauty-skincare-05.jpg"
+    },
+    {
+      "sourceProductId": "beauty-skincare-06",
+      "category": "Beauty",
+      "subcategory": "skincare",
+      "title": "Gentle Exfoliating Face Wash",
+      "description": "An exfoliating cleanser concept for occasional use.",
+      "price": 449,
+      "image": "/images/beauty/beauty-skincare-06.jpg"
+    },
+    {
+      "sourceProductId": "beauty-skincare-07",
+      "category": "Beauty",
+      "subcategory": "skincare",
+      "title": "Barrier Support Moisturizer",
+      "description": "A moisturizer concept positioned for a simple skin-barrier routine.",
+      "price": 699,
+      "image": "/images/beauty/beauty-skincare-07.jpg"
+    },
+    {
+      "sourceProductId": "beauty-skincare-08",
+      "category": "Beauty",
+      "subcategory": "skincare",
+      "title": "Lightweight Gel Moisturizer",
+      "description": "A gel moisturizer concept for a lightweight skin feel.",
+      "price": 499,
+      "image": "/images/beauty/beauty-skincare-08.jpg"
+    },
+    {
+      "sourceProductId": "beauty-skincare-09",
+      "category": "Beauty",
+      "subcategory": "skincare",
+      "title": "Micellar Cleansing Water",
+      "description": "A micellar-water concept for removing everyday makeup and impurities.",
+      "price": 399,
+      "image": "/images/beauty/beauty-skincare-09.jpg"
+    },
+    {
+      "sourceProductId": "beauty-skincare-10",
+      "category": "Beauty",
+      "subcategory": "skincare",
+      "title": "Overnight Hydration Cream",
+      "description": "An overnight cream concept for an evening skincare routine.",
+      "price": 749,
+      "image": "/images/beauty/beauty-skincare-10.jpg"
+    },
+    {
+      "sourceProductId": "beauty-skincare-11",
+      "category": "Beauty",
+      "subcategory": "skincare",
+      "title": "Facial Toner Mist",
+      "description": "A facial mist concept for a refreshing skincare step.",
+      "price": 449,
+      "image": "/images/beauty/beauty-skincare-11.jpg"
+    },
+    {
+      "sourceProductId": "beauty-fragrances-01",
+      "category": "Beauty",
+      "subcategory": "fragrances",
+      "title": "Fresh Citrus Eau de Parfum",
+      "description": "A fictional citrus fragrance concept; scent notes and concentration are illustrative.",
+      "price": 1499,
+      "image": "/images/beauty/beauty-fragrances-01.jpg"
+    },
+    {
+      "sourceProductId": "beauty-fragrances-03",
+      "category": "Beauty",
+      "subcategory": "fragrances",
+      "title": "Woody Amber Fragrance",
+      "description": "A fictional woody fragrance concept; not associated with a real brand.",
+      "price": 2499,
+      "image": "/images/beauty/beauty-fragrances-03.jpg"
+    },
+    {
+      "sourceProductId": "beauty-fragrances-04",
+      "category": "Beauty",
+      "subcategory": "fragrances",
+      "title": "Light Fresh Body Mist",
+      "description": "A fictional light body-mist concept for everyday use.",
+      "price": 499,
+      "image": "/images/beauty/beauty-fragrances-04.jpg"
+    },
+    {
+      "sourceProductId": "beauty-fragrances-05",
+      "category": "Beauty",
+      "subcategory": "fragrances",
+      "title": "Warm Vanilla Eau de Toilette",
+      "description": "A fictional vanilla fragrance concept with illustrative notes.",
+      "price": 999,
+      "image": "/images/beauty/beauty-fragrances-05.jpg"
+    },
+    {
+      "sourceProductId": "beauty-fragrances-08",
+      "category": "Beauty",
+      "subcategory": "fragrances",
+      "title": "Travel-Size Fragrance Duo",
+      "description": "A fictional two-piece travel fragrance set; volume is illustrative.",
+      "price": 899,
+      "image": "/images/beauty/beauty-fragrances-08.jpg"
+    },
+    {
+      "sourceProductId": "beauty-fragrances-09",
+      "category": "Beauty",
+      "subcategory": "fragrances",
+      "title": "Unisex Fresh Fragrance",
+      "description": "A fictional unisex fragrance concept with a fresh scent direction.",
+      "price": 1599,
+      "image": "/images/beauty/beauty-fragrances-09.jpg"
+    },
+    {
+      "sourceProductId": "beauty-fragrances-11",
+      "category": "Beauty",
+      "subcategory": "fragrances",
+      "title": "Citrus Body Mist Duo",
+      "description": "A fictional body-mist duo concept; quantities require final specification.",
+      "price": 799,
+      "image": "/images/beauty/beauty-fragrances-11.jpg"
+    },
+    {
+      "sourceProductId": "beauty-hair-care-01",
+      "category": "Beauty",
+      "subcategory": "hair-care",
+      "title": "Daily Nourishing Shampoo",
+      "description": "A shampoo concept for a basic hair-washing routine.",
+      "price": 349,
+      "image": "/images/beauty/beauty-hair-care-01.jpg"
+    },
+    {
+      "sourceProductId": "beauty-hair-care-02",
+      "category": "Beauty",
+      "subcategory": "hair-care",
+      "title": "Lightweight Daily Conditioner",
+      "description": "A conditioner concept for everyday hair care.",
+      "price": 379,
+      "image": "/images/beauty/beauty-hair-care-02.jpg"
+    },
+    {
+      "sourceProductId": "beauty-hair-care-03",
+      "category": "Beauty",
+      "subcategory": "hair-care",
+      "title": "Leave-In Hair Conditioner",
+      "description": "A leave-in conditioner concept for post-wash styling.",
+      "price": 449,
+      "image": "/images/beauty/beauty-hair-care-03.jpg"
+    },
+    {
+      "sourceProductId": "beauty-hair-care-04",
+      "category": "Beauty",
+      "subcategory": "hair-care",
+      "title": "Hair Styling Serum",
+      "description": "A hair-serum concept for finishing and styling.",
+      "price": 499,
+      "image": "/images/beauty/beauty-hair-care-04.jpg"
+    },
+    {
+      "sourceProductId": "beauty-hair-care-05",
+      "category": "Beauty",
+      "subcategory": "hair-care",
+      "title": "Scalp Care Shampoo",
+      "description": "A scalp-care shampoo concept; treatment claims are not made.",
+      "price": 399,
+      "image": "/images/beauty/beauty-hair-care-05.jpg"
+    },
+    {
+      "sourceProductId": "beauty-body-care-01",
+      "category": "Beauty",
+      "subcategory": "body-care",
+      "title": "Daily Body Lotion",
+      "description": "A body-lotion concept for everyday moisturising.",
+      "price": 349,
+      "image": "/images/beauty/beauty-body-care-01.jpg"
+    },
+    {
+      "sourceProductId": "beauty-body-care-02",
+      "category": "Beauty",
+      "subcategory": "body-care",
+      "title": "Gentle Body Wash",
+      "description": "A body-wash concept for a simple bathing routine.",
+      "price": 299,
+      "image": "/images/beauty/beauty-body-care-02.jpg"
+    },
+    {
+      "sourceProductId": "beauty-body-care-03",
+      "category": "Beauty",
+      "subcategory": "body-care",
+      "title": "Exfoliating Body Scrub",
+      "description": "A body-scrub concept for occasional exfoliation.",
+      "price": 399,
+      "image": "/images/beauty/beauty-body-care-03.jpg"
+    },
+    {
+      "sourceProductId": "beauty-body-care-04",
+      "category": "Beauty",
+      "subcategory": "body-care",
+      "title": "Nourishing Hand Cream",
+      "description": "A hand-cream concept for keeping hands moisturised.",
+      "price": 249,
+      "image": "/images/beauty/beauty-body-care-04.jpg"
+    },
+    {
+      "sourceProductId": "beauty-body-care-05",
+      "category": "Beauty",
+      "subcategory": "body-care",
+      "title": "Refreshing Foot Cream",
+      "description": "A foot-cream concept for routine foot care.",
+      "price": 299,
+      "image": "/images/beauty/beauty-body-care-05.jpg"
+    },
+    {
+      "sourceProductId": "beauty-nails-02",
+      "category": "Beauty",
+      "subcategory": "nails",
+      "title": "Quick-Dry Nail Colour",
+      "description": "A quick-dry nail-colour concept; drying-time claims require testing.",
+      "price": 299,
+      "image": "/images/beauty/beauty-nails-02.jpg"
+    },
+    {
+      "sourceProductId": "beauty-nails-03",
+      "category": "Beauty",
+      "subcategory": "nails",
+      "title": "Nail Care Starter Kit",
+      "description": "A basic nail-care kit concept for home grooming.",
+      "price": 599,
+      "image": "/images/beauty/beauty-nails-03.jpg"
+    },
+    {
+      "sourceProductId": "beauty-beauty-tools-01",
+      "category": "Beauty",
+      "subcategory": "beauty-tools",
+      "title": "Facial Cleansing Brush",
+      "description": "A facial cleansing tool concept; material and charging details require confirmation.",
+      "price": 799,
+      "image": "/images/beauty/beauty-beauty-tools-01.jpg"
+    },
+    {
+      "sourceProductId": "beauty-beauty-tools-02",
+      "category": "Beauty",
+      "subcategory": "beauty-tools",
+      "title": "Makeup Sponge Applicator Set",
+      "description": "A reusable makeup sponge set concept for blending products.",
+      "price": 349,
+      "image": "/images/beauty/beauty-beauty-tools-02.jpg"
+    },
+    {
+      "sourceProductId": "home-living-furniture-02",
+      "category": "Home & Living",
+      "subcategory": "furniture",
+      "title": "Solid Wood Study Desk",
+      "description": "A study desk concept with a simple work surface; wood type must be specified.",
+      "price": 12999,
+      "image": "/images/home-living/home-living-furniture-02.jpg"
+    },
+    {
+      "sourceProductId": "home-living-furniture-05",
+      "category": "Home & Living",
+      "subcategory": "furniture",
+      "title": "Round Four-Person Dining Table",
+      "description": "A dining-table concept for a compact dining area; chair inclusion must be specified.",
+      "price": 18999,
+      "image": "/images/home-living/home-living-furniture-05.jpg"
+    },
+    {
+      "sourceProductId": "home-living-home-decor-01",
+      "category": "Home & Living",
+      "subcategory": "home-decor",
+      "title": "Ceramic Table Vase",
+      "description": "A ceramic-style vase concept for shelves and table arrangements.",
+      "price": 899,
+      "image": "/images/home-living/home-living-home-decor-01.jpg"
+    },
+    {
+      "sourceProductId": "home-living-home-decor-04",
+      "category": "Home & Living",
+      "subcategory": "home-decor",
+      "title": "Woven Storage Basket",
+      "description": "A woven-style basket concept for organising household items.",
+      "price": 699,
+      "image": "/images/home-living/home-living-home-decor-04.jpg"
+    },
+    {
+      "sourceProductId": "home-living-home-decor-05",
+      "category": "Home & Living",
+      "subcategory": "home-decor",
+      "title": "Minimal Wall Clock",
+      "description": "A wall-clock concept with a simple dial design.",
+      "price": 999,
+      "image": "/images/home-living/home-living-home-decor-05.jpg"
+    },
+    {
+      "sourceProductId": "home-living-kitchen-dining-01",
+      "category": "Home & Living",
+      "subcategory": "kitchen-dining",
+      "title": "Stainless Steel Water Bottle",
+      "description": "A reusable stainless-steel bottle concept; capacity and grade require confirmation.",
+      "price": 499,
+      "image": "/images/home-living/home-living-kitchen-dining-01.jpg"
+    },
+    {
+      "sourceProductId": "home-living-kitchen-dining-02",
+      "category": "Home & Living",
+      "subcategory": "kitchen-dining",
+      "title": "Bamboo Cooking Spatula",
+      "description": "A bamboo-style spatula concept for everyday cooking.",
+      "price": 299,
+      "image": "/images/home-living/home-living-kitchen-dining-02.jpg"
+    },
+    {
+      "sourceProductId": "home-living-kitchen-dining-03",
+      "category": "Home & Living",
+      "subcategory": "kitchen-dining",
+      "title": "Ceramic Dinner Plate Set",
+      "description": "A dinner-plate set concept; piece count and dimensions require confirmation.",
+      "price": 899,
+      "image": "/images/home-living/home-living-kitchen-dining-03.jpg"
+    },
+    {
+      "sourceProductId": "home-living-kitchen-dining-04",
+      "category": "Home & Living",
+      "subcategory": "kitchen-dining",
+      "title": "Glass Storage Jar Set",
+      "description": "A kitchen storage jar set concept for dry ingredients.",
+      "price": 699,
+      "image": "/images/home-living/home-living-kitchen-dining-04.jpg"
+    },
+    {
+      "sourceProductId": "home-living-kitchen-dining-05",
+      "category": "Home & Living",
+      "subcategory": "kitchen-dining",
+      "title": "Nonstick Frying Pan",
+      "description": "A frying-pan concept; coating type and compatibility require confirmation.",
+      "price": 1199,
+      "image": "/images/home-living/home-living-kitchen-dining-05.jpg"
+    },
+    {
+      "sourceProductId": "home-living-kitchen-dining-06",
+      "category": "Home & Living",
+      "subcategory": "kitchen-dining",
+      "title": "Stainless Steel Saucepan",
+      "description": "A saucepan concept for routine stovetop cooking.",
+      "price": 999,
+      "image": "/images/home-living/home-living-kitchen-dining-06.jpg"
+    },
+    {
+      "sourceProductId": "home-living-kitchen-dining-07",
+      "category": "Home & Living",
+      "subcategory": "kitchen-dining",
+      "title": "Measuring Cup and Spoon Set",
+      "description": "A measuring set concept for home baking and cooking.",
+      "price": 349,
+      "image": "/images/home-living/home-living-kitchen-dining-07.jpg"
+    },
+    {
+      "sourceProductId": "home-living-kitchen-dining-08",
+      "category": "Home & Living",
+      "subcategory": "kitchen-dining",
+      "title": "Insulated Lunch Container",
+      "description": "A lunch-container concept; capacity and insulation performance require confirmation.",
+      "price": 799,
+      "image": "/images/home-living/home-living-kitchen-dining-08.jpg"
+    },
+    {
+      "sourceProductId": "home-living-kitchen-dining-09",
+      "category": "Home & Living",
+      "subcategory": "kitchen-dining",
+      "title": "Cotton Kitchen Towel Set",
+      "description": "A kitchen towel set concept for everyday cleaning and drying.",
+      "price": 399,
+      "image": "/images/home-living/home-living-kitchen-dining-09.jpg"
+    },
+    {
+      "sourceProductId": "home-living-kitchen-dining-10",
+      "category": "Home & Living",
+      "subcategory": "kitchen-dining",
+      "title": "Manual Vegetable Chopper",
+      "description": "A manual chopper concept for basic food preparation.",
+      "price": 599,
+      "image": "/images/home-living/home-living-kitchen-dining-10.jpg"
+    },
+    {
+      "sourceProductId": "home-living-kitchen-dining-11",
+      "category": "Home & Living",
+      "subcategory": "kitchen-dining",
+      "title": "Wooden Serving Board",
+      "description": "A serving-board concept for snacks and food presentation.",
+      "price": 649,
+      "image": "/images/home-living/home-living-kitchen-dining-11.jpg"
+    },
+    {
+      "sourceProductId": "home-living-kitchen-dining-12",
+      "category": "Home & Living",
+      "subcategory": "kitchen-dining",
+      "title": "Airtight Food Container Set",
+      "description": "A food-container set concept; capacities require confirmation.",
+      "price": 899,
+      "image": "/images/home-living/home-living-kitchen-dining-12.jpg"
+    },
+    {
+      "sourceProductId": "home-living-kitchen-dining-13",
+      "category": "Home & Living",
+      "subcategory": "kitchen-dining",
+      "title": "Stainless Steel Cutlery Set",
+      "description": "A cutlery set concept; piece count and steel grade require confirmation.",
+      "price": 1299,
+      "image": "/images/home-living/home-living-kitchen-dining-13.jpg"
+    },
+    {
+      "sourceProductId": "home-living-kitchen-dining-14",
+      "category": "Home & Living",
+      "subcategory": "kitchen-dining",
+      "title": "Ceramic Coffee Mug Pair",
+      "description": "A two-mug concept for everyday hot drinks.",
+      "price": 499,
+      "image": "/images/home-living/home-living-kitchen-dining-14.jpg"
+    },
+    {
+      "sourceProductId": "home-living-kitchen-dining-15",
+      "category": "Home & Living",
+      "subcategory": "kitchen-dining",
+      "title": "Silicone Cooking Utensil Set",
+      "description": "A heat-resistant utensil-set concept; temperature rating requires confirmation.",
+      "price": 799,
+      "image": "/images/home-living/home-living-kitchen-dining-15.jpg"
+    },
+    {
+      "sourceProductId": "home-living-kitchen-dining-16",
+      "category": "Home & Living",
+      "subcategory": "kitchen-dining",
+      "title": "Kitchen Sink Organizer",
+      "description": "A sink-side organiser concept for sponges and cleaning tools.",
+      "price": 449,
+      "image": "/images/home-living/home-living-kitchen-dining-16.jpg"
+    },
+    {
+      "sourceProductId": "home-living-kitchen-dining-17",
+      "category": "Home & Living",
+      "subcategory": "kitchen-dining",
+      "title": "Compact Spice Rack",
+      "description": "A spice-rack concept for organising frequently used seasonings.",
+      "price": 999,
+      "image": "/images/home-living/home-living-kitchen-dining-17.jpg"
+    },
+    {
+      "sourceProductId": "home-living-kitchen-dining-18",
+      "category": "Home & Living",
+      "subcategory": "kitchen-dining",
+      "title": "Reusable Baking Mat",
+      "description": "A reusable baking-mat concept; oven temperature limits require confirmation.",
+      "price": 399,
+      "image": "/images/home-living/home-living-kitchen-dining-18.jpg"
+    },
+    {
+      "sourceProductId": "home-living-kitchen-dining-19",
+      "category": "Home & Living",
+      "subcategory": "kitchen-dining",
+      "title": "Dish Drying Rack",
+      "description": "A countertop dish-rack concept for drying washed utensils.",
+      "price": 1099,
+      "image": "/images/home-living/home-living-kitchen-dining-19.jpg"
+    },
+    {
+      "sourceProductId": "home-living-kitchen-dining-20",
+      "category": "Home & Living",
+      "subcategory": "kitchen-dining",
+      "title": "Glass Oil Dispenser",
+      "description": "An oil-dispenser concept for controlled kitchen pouring.",
+      "price": 349,
+      "image": "/images/home-living/home-living-kitchen-dining-20.jpg"
+    },
+    {
+      "sourceProductId": "home-living-kitchen-dining-21",
+      "category": "Home & Living",
+      "subcategory": "kitchen-dining",
+      "title": "Manual Citrus Juicer",
+      "description": "A manual citrus juicer concept for small-batch juice preparation.",
+      "price": 299,
+      "image": "/images/home-living/home-living-kitchen-dining-21.jpg"
+    },
+    {
+      "sourceProductId": "home-living-kitchen-dining-22",
+      "category": "Home & Living",
+      "subcategory": "kitchen-dining",
+      "title": "Insulated Travel Tumbler",
+      "description": "A travel-tumbler concept; thermal performance requires confirmation.",
+      "price": 699,
+      "image": "/images/home-living/home-living-kitchen-dining-22.jpg"
+    },
+    {
+      "sourceProductId": "home-living-kitchen-dining-23",
+      "category": "Home & Living",
+      "subcategory": "kitchen-dining",
+      "title": "Kitchen Apron",
+      "description": "A kitchen apron concept for everyday cooking tasks.",
+      "price": 499,
+      "image": "/images/home-living/home-living-kitchen-dining-23.jpg"
+    },
+    {
+      "sourceProductId": "home-living-kitchen-dining-24",
+      "category": "Home & Living",
+      "subcategory": "kitchen-dining",
+      "title": "Cotton Table Runner",
+      "description": "A table-runner concept for simple dining-table styling.",
+      "price": 599,
+      "image": "/images/home-living/home-living-kitchen-dining-24.jpg"
+    },
+    {
+      "sourceProductId": "home-living-kitchen-dining-25",
+      "category": "Home & Living",
+      "subcategory": "kitchen-dining",
+      "title": "Mixing Bowl Set",
+      "description": "A mixing-bowl set concept for food preparation.",
+      "price": 899,
+      "image": "/images/home-living/home-living-kitchen-dining-25.jpg"
+    },
+    {
+      "sourceProductId": "home-living-kitchen-dining-26",
+      "category": "Home & Living",
+      "subcategory": "kitchen-dining",
+      "title": "Stainless Steel Colander",
+      "description": "A colander concept for draining pasta and washed vegetables.",
+      "price": 449,
+      "image": "/images/home-living/home-living-kitchen-dining-26.jpg"
+    },
+    {
+      "sourceProductId": "home-living-kitchen-dining-27",
+      "category": "Home & Living",
+      "subcategory": "kitchen-dining",
+      "title": "Reusable Food Wrap Set",
+      "description": "A reusable food-wrap concept for covering and storing food.",
+      "price": 399,
+      "image": "/images/home-living/home-living-kitchen-dining-27.jpg"
+    },
+    {
+      "sourceProductId": "home-living-kitchen-dining-28",
+      "category": "Home & Living",
+      "subcategory": "kitchen-dining",
+      "title": "Manual Pepper Grinder",
+      "description": "A pepper-grinder concept for seasoning at the table.",
+      "price": 549,
+      "image": "/images/home-living/home-living-kitchen-dining-28.jpg"
+    },
+    {
+      "sourceProductId": "home-living-kitchen-dining-29",
+      "category": "Home & Living",
+      "subcategory": "kitchen-dining",
+      "title": "Ceramic Baking Dish",
+      "description": "A baking-dish concept; oven-safe status requires confirmation.",
+      "price": 799,
+      "image": "/images/home-living/home-living-kitchen-dining-29.jpg"
+    },
+    {
+      "sourceProductId": "home-living-kitchen-dining-30",
+      "category": "Home & Living",
+      "subcategory": "kitchen-dining",
+      "title": "Wooden Rolling Pin",
+      "description": "A rolling-pin concept for pastry and dough preparation.",
+      "price": 349,
+      "image": "/images/home-living/home-living-kitchen-dining-30.jpg"
+    },
+    {
+      "sourceProductId": "home-living-kitchen-dining-31",
+      "category": "Home & Living",
+      "subcategory": "kitchen-dining",
+      "title": "Kitchen Storage Canister",
+      "description": "A dry-food canister concept for pantry organisation.",
+      "price": 499,
+      "image": "/images/home-living/home-living-kitchen-dining-31.jpg"
+    },
+    {
+      "sourceProductId": "home-living-kitchen-dining-32",
+      "category": "Home & Living",
+      "subcategory": "kitchen-dining",
+      "title": "Silicone Ice Tray Set",
+      "description": "An ice-tray set concept for home freezer use.",
+      "price": 299,
+      "image": "/images/home-living/home-living-kitchen-dining-32.jpg"
+    },
+    {
+      "sourceProductId": "home-living-kitchen-dining-33",
+      "category": "Home & Living",
+      "subcategory": "kitchen-dining",
+      "title": "Stainless Steel Tea Strainer",
+      "description": "A tea-strainer concept for loose-leaf tea preparation.",
+      "price": 199,
+      "image": "/images/home-living/home-living-kitchen-dining-33.jpg"
+    },
+    {
+      "sourceProductId": "home-living-lighting-02",
+      "category": "Home & Living",
+      "subcategory": "lighting",
+      "title": "Warm Ambient Floor Lamp",
+      "description": "A floor-lamp concept for ambient room lighting; electrical specifications require confirmation.",
+      "price": 3499,
+      "image": "/images/home-living/home-living-lighting-02.jpg"
+    },
+    {
+      "sourceProductId": "home-living-bedding-bath-01",
+      "category": "Home & Living",
+      "subcategory": "bedding-bath",
+      "title": "Cotton Bath Towel Set",
+      "description": "A cotton bath-towel set concept; dimensions, weight and piece count require confirmation.",
+      "price": 1299,
+      "image": "/images/home-living/home-living-bedding-bath-01.jpg"
+    }
+  ],
+  "excluded": [
+    {
+      "sourceProductId": "electronics-smartphones-07",
+      "category": "Electronics",
+      "subcategory": "smartphones",
+      "title": "Budget 4G Smartphone",
+      "reason": "Redundant entry-level smartphone alongside Budget/Entry-Level selection and 10 original phones"
+    },
+    {
+      "sourceProductId": "electronics-smartphones-10",
+      "category": "Electronics",
+      "subcategory": "smartphones",
+      "title": "Slim Design 5G Smartphone",
+      "reason": "Redundant general 5G smartphone"
+    },
+    {
+      "sourceProductId": "electronics-smartphones-11",
+      "category": "Electronics",
+      "subcategory": "smartphones",
+      "title": "Dual-SIM Android Smartphone",
+      "reason": "Redundant dual-SIM smartphone"
+    },
+    {
+      "sourceProductId": "electronics-smartphones-14",
+      "category": "Electronics",
+      "subcategory": "smartphones",
+      "title": "Large-Battery 4G Smartphone",
+      "reason": "Near-duplicate of Long-Battery Android Smartphone"
+    },
+    {
+      "sourceProductId": "electronics-smartphones-15",
+      "category": "Electronics",
+      "subcategory": "smartphones",
+      "title": "AMOLED Display Smartphone",
+      "reason": "Redundant midrange smartphone"
+    },
+    {
+      "sourceProductId": "electronics-smartphones-16",
+      "category": "Electronics",
+      "subcategory": "smartphones",
+      "title": "128GB Everyday 5G Smartphone",
+      "reason": "Near-duplicate of Android 5G Smartphone 128GB"
+    },
+    {
+      "sourceProductId": "electronics-smartphones-17",
+      "category": "Electronics",
+      "subcategory": "smartphones",
+      "title": "Camera-Focused Android Smartphone",
+      "reason": "Near-duplicate of Midrange Camera Smartphone"
+    },
+    {
+      "sourceProductId": "electronics-smartphones-18",
+      "category": "Electronics",
+      "subcategory": "smartphones",
+      "title": "Lightweight Android Smartphone",
+      "reason": "Redundant everyday Android smartphone"
+    },
+    {
+      "sourceProductId": "electronics-smartphones-19",
+      "category": "Electronics",
+      "subcategory": "smartphones",
+      "title": "Premium Compact Smartphone",
+      "reason": "Redundant compact/premium smartphone"
+    },
+    {
+      "sourceProductId": "electronics-smartphones-20",
+      "category": "Electronics",
+      "subcategory": "smartphones",
+      "title": "Refurbished-Style Smartphone Demo",
+      "reason": "Refurbished-style listing with ambiguous condition"
+    },
+    {
+      "sourceProductId": "fashion-shirts-03",
+      "category": "Fashion",
+      "subcategory": "shirts",
+      "title": "Checked Casual Shirt",
+      "reason": "Near-duplicate of original Check/Plaid shirts"
+    },
+    {
+      "sourceProductId": "fashion-shirts-04",
+      "category": "Fashion",
+      "subcategory": "shirts",
+      "title": "Formal Solid Shirt",
+      "reason": "Reduces shirt overlap with 5 original shirts"
+    },
+    {
+      "sourceProductId": "fashion-dresses-01",
+      "category": "Fashion",
+      "subcategory": "dresses",
+      "title": "Floral Day Dress",
+      "reason": "Reduces dress overlap with 5 original dresses"
+    },
+    {
+      "sourceProductId": "fashion-dresses-02",
+      "category": "Fashion",
+      "subcategory": "dresses",
+      "title": "Minimal A-Line Dress",
+      "reason": "Reduces dress overlap with 5 original dresses"
+    },
+    {
+      "sourceProductId": "fashion-dresses-03",
+      "category": "Fashion",
+      "subcategory": "dresses",
+      "title": "Knee-Length Office Dress",
+      "reason": "Reduces dress overlap with 5 original dresses"
+    },
+    {
+      "sourceProductId": "fashion-dresses-04",
+      "category": "Fashion",
+      "subcategory": "dresses",
+      "title": "Printed Summer Dress",
+      "reason": "Near-duplicate of original Girl Summer Dress"
+    },
+    {
+      "sourceProductId": "fashion-dresses-06",
+      "category": "Fashion",
+      "subcategory": "dresses",
+      "title": "Sleeveless Casual Dress",
+      "reason": "Reduces dress overlap with 5 original dresses"
+    },
+    {
+      "sourceProductId": "fashion-dresses-07",
+      "category": "Fashion",
+      "subcategory": "dresses",
+      "title": "Long-Sleeve Midi Dress",
+      "reason": "Reduces dress overlap with 5 original dresses"
+    },
+    {
+      "sourceProductId": "fashion-dresses-08",
+      "category": "Fashion",
+      "subcategory": "dresses",
+      "title": "Cotton Tiered Dress",
+      "reason": "Reduces dress overlap with 5 original dresses"
+    },
+    {
+      "sourceProductId": "fashion-dresses-10",
+      "category": "Fashion",
+      "subcategory": "dresses",
+      "title": "Shirt Dress",
+      "reason": "Reduces dress overlap with 5 original dresses"
+    },
+    {
+      "sourceProductId": "beauty-makeup-01",
+      "category": "Beauty",
+      "subcategory": "makeup",
+      "title": "Everyday Matte Lipstick",
+      "reason": "Near-duplicate of original Red Lipstick"
+    },
+    {
+      "sourceProductId": "beauty-makeup-04",
+      "category": "Beauty",
+      "subcategory": "makeup",
+      "title": "Pressed Powder Compact",
+      "reason": "Near-duplicate of original Powder Canister"
+    },
+    {
+      "sourceProductId": "beauty-makeup-05",
+      "category": "Beauty",
+      "subcategory": "makeup",
+      "title": "Neutral Eyeshadow Palette",
+      "reason": "Near-duplicate of original Eyeshadow Palette with Mirror"
+    },
+    {
+      "sourceProductId": "beauty-makeup-06",
+      "category": "Beauty",
+      "subcategory": "makeup",
+      "title": "Lengthening Mascara",
+      "reason": "Near-duplicate of original Essence Mascara Lash Princess"
+    },
+    {
+      "sourceProductId": "beauty-fragrances-02",
+      "category": "Beauty",
+      "subcategory": "fragrances",
+      "title": "Soft Floral Eau de Parfum Demo",
+      "reason": "Overlaps original floral fragrances (Gucci Bloom, Dior J'adore)"
+    },
+    {
+      "sourceProductId": "beauty-fragrances-06",
+      "category": "Beauty",
+      "subcategory": "fragrances",
+      "title": "Green Botanical Fragrance Demo",
+      "reason": "Reduces fragrance overlap with 5 original perfumes"
+    },
+    {
+      "sourceProductId": "beauty-fragrances-07",
+      "category": "Beauty",
+      "subcategory": "fragrances",
+      "title": "Classic Musk Body Spray Demo",
+      "reason": "Reduces fragrance overlap with 5 original perfumes"
+    },
+    {
+      "sourceProductId": "beauty-fragrances-10",
+      "category": "Beauty",
+      "subcategory": "fragrances",
+      "title": "Floral Evening Fragrance Demo",
+      "reason": "Overlaps original evening/floral perfumes (Chanel Coco Noir)"
+    },
+    {
+      "sourceProductId": "beauty-fragrances-12",
+      "category": "Beauty",
+      "subcategory": "fragrances",
+      "title": "Premium Fragrance Gift Set Demo",
+      "reason": "Reduces fragrance overlap with 5 original designer perfumes"
+    },
+    {
+      "sourceProductId": "beauty-nails-01",
+      "category": "Beauty",
+      "subcategory": "nails",
+      "title": "Neutral Nail Polish Set",
+      "reason": "Near-duplicate of original Red Nail Polish"
+    },
+    {
+      "sourceProductId": "home-living-furniture-01",
+      "category": "Home & Living",
+      "subcategory": "furniture",
+      "title": "Compact Two-Seater Sofa Demo",
+      "reason": "Near-duplicate of original Annibale Colombo Sofa"
+    },
+    {
+      "sourceProductId": "home-living-furniture-03",
+      "category": "Home & Living",
+      "subcategory": "furniture",
+      "title": "Ergonomic Office Chair Demo",
+      "reason": "Overlaps original Knoll Saarinen Executive Conference Chair"
+    },
+    {
+      "sourceProductId": "home-living-furniture-04",
+      "category": "Home & Living",
+      "subcategory": "furniture",
+      "title": "Queen-Size Storage Bed Demo",
+      "reason": "Near-duplicate of original Annibale Colombo Bed"
+    },
+    {
+      "sourceProductId": "home-living-furniture-06",
+      "category": "Home & Living",
+      "subcategory": "furniture",
+      "title": "Two-Door Wardrobe Demo",
+      "reason": "Selected Study Desk + Dining Table as the 2 most distinct furniture types"
+    },
+    {
+      "sourceProductId": "home-living-furniture-07",
+      "category": "Home & Living",
+      "subcategory": "furniture",
+      "title": "Bedside Drawer Unit Demo",
+      "reason": "Near-duplicate of original Bedside Table African Cherry"
+    },
+    {
+      "sourceProductId": "home-living-home-decor-02",
+      "category": "Home & Living",
+      "subcategory": "home-decor",
+      "title": "Framed Abstract Wall Art",
+      "reason": "Similar wall-display category to original Family Tree Photo Frame"
+    },
+    {
+      "sourceProductId": "home-living-home-decor-03",
+      "category": "Home & Living",
+      "subcategory": "home-decor",
+      "title": "Decorative Table Lamp Base",
+      "reason": "Near-duplicate of original Table Lamp"
+    },
+    {
+      "sourceProductId": "home-living-home-decor-06",
+      "category": "Home & Living",
+      "subcategory": "home-decor",
+      "title": "Decorative Cushion Cover Set",
+      "reason": "Deferred to keep exact 40-item quota (retaining vase, basket, wall clock)"
+    },
+    {
+      "sourceProductId": "home-living-home-decor-07",
+      "category": "Home & Living",
+      "subcategory": "home-decor",
+      "title": "Small Indoor Planter",
+      "reason": "Near-duplicate of original Plant Pot & House Showpiece Plant"
+    },
+    {
+      "sourceProductId": "home-living-lighting-01",
+      "category": "Home & Living",
+      "subcategory": "lighting",
+      "title": "Adjustable Desk Lamp Demo",
+      "reason": "Deferred so Warm Ambient Floor Lamp complements original Table Lamp"
+    }
+  ]
+}

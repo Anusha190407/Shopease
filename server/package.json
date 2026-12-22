@@ -2,7 +2,7 @@
   "name": "nestro-server",
   "version": "1.0.0",
   "type": "module",
-  "scripts": { "dev": "tsx watch src/index.ts", "start": "node dist/index.js", "build": "tsc", "seed": "tsx src/seed.ts", "test": "npm run build && node --test test/*.test.js" },
+  "scripts": { "dev": "tsx watch src/index.ts", "start": "node dist/index.js", "build": "tsc", "seed": "tsx src/seed.ts", "import:catalogue": "tsx src/catalogue-importer.ts", "repair:catalogue-quality": "node dist/repair-catalogue-quality.js", "enrich:legacy-subcategories": "node dist/add-legacy-subcategories.js", "finalize:catalogue-quality": "node dist/finalize-catalogue-quality.js", "refine:catalogue-copy": "node dist/refine-similar-description.js", "test": "npm run build && node --test test/*.test.js" },
   "dependencies": { "cors": "^2.8.5", "dotenv": "^16.4.7", "express": "^4.21.2", "mongoose": "^8.9.3" },
   "devDependencies": { "@types/cors": "^2.8.17", "@types/express": "^5.0.0", "@types/node": "^22.10.5", "tsx": "^4.19.2", "typescript": "~5.6.2" }
 }

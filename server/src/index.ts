@@ -3,24 +3,37 @@ import express from 'express';
 import cors from 'cors';
 import mongoose from 'mongoose';
 import { randomUUID } from 'node:crypto';
-import { Product, CATEGORIES } from './models/Product.js';
+import { Product } from './models/Product.js';
 import { Order } from './models/Order.js';
+import { parseProductDiscoveryQuery, ProductQueryError } from './product-discovery.js';
 
 const app = express();
-app.use(cors({ origin: process.env.CLIENT_ORIGIN || 'http://localhost:5173' }));
+app.use(cors({
+  origin: process.env.CLIENT_ORIGIN || 'http://localhost:5173',
+  exposedHeaders: ['X-Total-Count', 'X-Page', 'X-Page-Size', 'X-Total-Pages'],
+}));
 app.use(express.json({ limit: '32kb' }));
 const clean = (doc: any) => ({ ...doc.toObject(), id: doc._id.toString() });
 
 app.get('/api/health', (_req, res) => res.json({ status: 'ok', database: mongoose.connection.readyState === 1 }));
 app.get('/api/products', async (req, res, next) => {
   try {
-    const filter: Record<string, unknown> = { category: { $in: CATEGORIES } };
-    if (typeof req.query.category === 'string' && CATEGORIES.includes(req.query.category as typeof CATEGORIES[number])) filter.category = req.query.category;
-    if (typeof req.query.search === 'string' && req.query.search.trim()) filter.title = { $regex: req.query.search.trim().replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), $options: 'i' };
-    const sort: Record<string, 1 | -1> = req.query.sort === 'price-asc' ? { price: 1 } : req.query.sort === 'price-desc' ? { price: -1 } : {};
-    const products = await Product.find(filter).sort(sort).lean();
+    const options = parseProductDiscoveryQuery(req.query as Record<string, unknown>);
+    const total = await Product.countDocuments(options.filter);
+    let query = Product.find(options.filter).sort(options.sort);
+    if (options.paginated) query = query.skip(((options.page ?? 1) - 1) * (options.limit ?? 20)).limit(options.limit ?? 20);
+    const products = await query.lean();
+    res.setHeader('X-Total-Count', String(total));
+    if (options.paginated) {
+      res.setHeader('X-Page', String(options.page));
+      res.setHeader('X-Page-Size', String(options.limit));
+      res.setHeader('X-Total-Pages', String(Math.ceil(total / (options.limit ?? 20))));
+    }
     res.json(products.map((p: any) => ({ ...p, id: p._id.toString() })));
-  } catch (error) { next(error); }
+  } catch (error) {
+    if (error instanceof ProductQueryError) return res.status(error.status).json({ message: error.message });
+    next(error);
+  }
 });
 app.get('/api/products/:id', async (req, res, next) => {
   try {
@@ -74,14 +87,14 @@ const port = Number(process.env.PORT || 4000);
 if (process.env.NODE_ENV !== 'test') {
   const mongoUri = process.env.MONGODB_URI?.trim();
   if (!mongoUri) {
-    console.error('MONGODB_URI is missing. Paste your Atlas connection string into the project root .env file.');
+    console.error('MONGODB_URI is missing. Add your MongoDB connection string to the project root .env file.');
     process.exitCode = 1;
   } else {
     mongoose.connect(mongoUri, { dbName: 'nestro' }).then(() => {
-      console.log('Connected to MongoDB Atlas database "nestro".');
+      console.log('Connected to MongoDB database "nestro".');
       app.listen(port, () => console.log(`Nestro API running at http://localhost:${port}`));
     }).catch((error: Error) => {
-      console.error('MongoDB Atlas connection failed:', error.message);
+      console.error('MongoDB connection failed:', error.message);
       process.exitCode = 1;
     });
     mongoose.connection.on('error', (error: Error) => console.error('MongoDB connection error:', error.message));

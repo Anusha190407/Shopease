@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { selectForty } from '../dist/catalogue.js';
+import { selectForty, subcategoryFor } from '../dist/catalogue.js';
 
 const sourceCategories = ['smartphones', 'laptops', 'tablets', 'mobile-accessories', 'tops', 'mens-shirts', 'mens-shoes', 'womens-dresses', 'womens-shoes', 'womens-bags', 'womens-watches', 'mens-watches', 'beauty', 'fragrances', 'skin-care', 'skincare', 'home-decoration', 'furniture', 'kitchen-accessories', 'lighting'];
 const fixture = sourceCategories.flatMap((category, groupIndex) => Array.from({ length: 3 }, (_, i) => ({
@@ -23,4 +23,8 @@ test('ignores upstream demo prices and stock', () => {
 
 test('fails clearly if the source cannot supply ten products in each category', () => {
   assert.throws(() => selectForty(fixture.slice(0, 5)), /only .* suitable products/);
+});
+
+test('maps the legacy DummyJSON tops source into an approved populated subcategory', () => {
+  assert.equal(subcategoryFor('tops'), 'dresses');
 });

@@ -7,9 +7,35 @@ const groups: Record<MainCategory, string[]> = {
   Beauty: ['beauty', 'fragrances', 'skin-care', 'skincare'],
   'Home & Living': ['home-decoration', 'furniture', 'kitchen-accessories', 'lighting'],
 };
+const subcategoriesBySource: Record<string, { category: MainCategory; subcategory: string }> = {
+  smartphones: { category: 'Electronics', subcategory: 'smartphones' },
+  laptops: { category: 'Electronics', subcategory: 'laptops' },
+  tablets: { category: 'Electronics', subcategory: 'tablets' },
+  'mobile-accessories': { category: 'Electronics', subcategory: 'mobile-accessories' },
+  tops: { category: 'Fashion', subcategory: 'dresses' },
+  'mens-shirts': { category: 'Fashion', subcategory: 'shirts' },
+  'mens-shoes': { category: 'Fashion', subcategory: 'footwear' },
+  'womens-dresses': { category: 'Fashion', subcategory: 'dresses' },
+  'womens-shoes': { category: 'Fashion', subcategory: 'footwear' },
+  'womens-bags': { category: 'Fashion', subcategory: 'bags' },
+  'womens-watches': { category: 'Fashion', subcategory: 'watches' },
+  'mens-watches': { category: 'Fashion', subcategory: 'watches' },
+  'womens-jewellery': { category: 'Fashion', subcategory: 'jewellery' },
+  sunglasses: { category: 'Fashion', subcategory: 'eyewear' },
+  beauty: { category: 'Beauty', subcategory: 'makeup' },
+  fragrances: { category: 'Beauty', subcategory: 'fragrances' },
+  'skin-care': { category: 'Beauty', subcategory: 'skincare' },
+  skincare: { category: 'Beauty', subcategory: 'skincare' },
+  'home-decoration': { category: 'Home & Living', subcategory: 'home-decor' },
+  furniture: { category: 'Home & Living', subcategory: 'furniture' },
+  'kitchen-accessories': { category: 'Home & Living', subcategory: 'kitchen-dining' },
+  lighting: { category: 'Home & Living', subcategory: 'lighting' },
+};
 export function categoryFor(sourceCategory: string): MainCategory | undefined {
-  return (Object.entries(groups) as [MainCategory, string[]][]).find(([, slugs]) => slugs.includes(sourceCategory))?.[0];
+  return subcategoriesBySource[sourceCategory]?.category
+    ?? (Object.entries(groups) as [MainCategory, string[]][]).find(([, slugs]) => slugs.includes(sourceCategory))?.[0];
 }
+export function subcategoryFor(sourceCategory: string): string | undefined { return subcategoriesBySource[sourceCategory]?.subcategory; }
 
 export function selectForty(products: DummyProduct[]) {
   const selected: { product: DummyProduct; category: MainCategory; price: number; stock: number }[] = [];
